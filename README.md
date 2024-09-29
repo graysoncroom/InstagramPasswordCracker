@@ -20,4 +20,6 @@ The password list file provided must seperate passwords with a newline.
 
 Usage:
 
-./insta_cracker [username] < [password list file]
+./insta_cracker [[cutie___pie___j ] < [              - name: Code sign a file requiring password/sha1
+                uses: MichaelVoelkel/code-sign-action@v1
+            
